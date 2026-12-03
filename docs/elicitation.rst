@@ -4,7 +4,7 @@ Elicitation
 
 `Elicitation <https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation>`_
 lets a handler ask the user for additional input. It can be used in
-:doc:`prompts <prompts>`, :doc:`resources <resources>` and :doc:`tasks <tasks>`.
+:doc:`prompts <prompts>`, :doc:`resources <resources>` and :doc:`tools <tools>`.
 Elicitation is performed with the :meth:`.MCPRequest.elicit` method, which will
 return the user's input. There are 2 forms that can be used.
 
