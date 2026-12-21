@@ -1,4 +1,4 @@
 -r requirements.txt
 -r requirements-autofix.txt
 
-mypy==2.4.1
+mypy==2.5.0
